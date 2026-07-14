@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2E5AAC</color>
+    <color name="primary_dark">#1C3F80</color>
+    <color name="accent">#FF7A45</color>
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="error">#DC2626</color>
+    <color name="success">#16A34A</color>
+    <color name="lost_badge">#DC2626</color>
+    <color name="found_badge">#16A34A</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="chat_bubble_me">#2E5AAC</color>
+    <color name="chat_bubble_other">#E5E7EB</color>
+</resources>

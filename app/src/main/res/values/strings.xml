@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Campus Lost &amp; Found</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="student_id">Student ID</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="reset_link_sent">Password reset link sent to your email</string>
+
+    <!-- Home -->
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="post_item">Post Item</string>
+    <string name="messages">Messages</string>
+    <string name="profile">Profile</string>
+    <string name="search_hint">Search by title, category, color…</string>
+    <string name="no_items_found">No items found</string>
+    <string name="all">All</string>
+    <string name="lost">Lost</string>
+    <string name="found">Found</string>
+
+    <!-- Post Item -->
+    <string name="post_lost_item">Post Lost Item</string>
+    <string name="post_found_item">Post Found Item</string>
+    <string name="item_title">Item Title</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="color">Color</string>
+    <string name="building">Building / Location</string>
+    <string name="contact_info">Contact Info</string>
+    <string name="add_photos">Add Photos</string>
+    <string name="submit">Submit</string>
+    <string name="item_posted_success">Item posted successfully</string>
+
+    <!-- Detail -->
+    <string name="item_detail">Item Details</string>
+    <string name="contact_finder">Contact</string>
+    <string name="mark_resolved">Mark as Resolved</string>
+    <string name="delete_post">Delete Post</string>
+    <string name="edit_post">Edit Post</string>
+    <string name="possible_matches">Possible Matches</string>
+    <string name="posted_by">Posted by %1$s</string>
+
+    <!-- Chat -->
+    <string name="chat">Chat</string>
+    <string name="type_message">Type a message…</string>
+    <string name="send">Send</string>
+    <string name="no_conversations">No conversations yet</string>
+
+    <!-- Profile -->
+    <string name="my_posts">My Posts</string>
+    <string name="logout">Logout</string>
+</resources>

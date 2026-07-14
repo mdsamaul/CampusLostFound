@@ -1,0 +1,30 @@
+{
+  "//": "This is a REFERENCE ONLY. Download your real google-services.json from",
+  "//2": "Firebase Console > Project Settings > Your apps > google-services.json",
+  "//3": "and place it at app/google-services.json (remove this example file, or leave it - it's ignored).",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "campus-lost-found-xxxxx",
+    "storage_bucket": "campus-lost-found-xxxxx.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:xxxxxxxxxxxxxxxx",
+        "android_client_info": {
+          "package_name": "com.campus.lostfound"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        { "current_key": "YOUR_API_KEY" }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
